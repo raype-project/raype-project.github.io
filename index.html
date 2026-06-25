@@ -28,6 +28,10 @@ a{color:var(--accent);text-decoration:none;}
 .switch a:hover{color:#e7ecf5;}
 .switch a.on{background:var(--accent);color:#0a0c10;}
 .wrap{max-width:1500px;margin:0 auto;padding:0 24px 110px;}
+.abstract{max-width:860px;margin:40px auto 0;}
+.abstract h2{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--muted);text-align:center;margin:0 0 14px;}
+.abstract p{font-size:16px;color:#c8cedb;margin:0;text-align:justify;}
 .links{display:flex;justify-content:center;gap:12px;margin-top:20px;flex-wrap:wrap;}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;
   border:1px solid var(--frame-edge);background:linear-gradient(180deg,#1c212b,#13161d);
@@ -36,10 +40,6 @@ a{color:var(--accent);text-decoration:none;}
 .btn:hover{border-color:var(--accent);background:linear-gradient(180deg,#222a38,#161a22);}
 .btn:active{transform:scale(.97);}
 .btn .ico{font-size:15px;line-height:1;}
-.abstract{max-width:860px;margin:40px auto 0;}
-.abstract h2{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
-  color:var(--muted);text-align:center;margin:0 0 14px;}
-.abstract p{font-size:16px;color:#c8cedb;margin:0;text-align:justify;}
 .teaser{max-width:760px;margin:34px auto 0;padding:14px;border-radius:14px;
   background:#fff;border:1px solid #2b3140;box-shadow:0 12px 34px rgba(0,0,0,.42);}
 .teaser img{width:100%;height:auto;display:block;border-radius:6px;}
@@ -124,6 +124,7 @@ footer{max-width:860px;margin:80px auto 0;text-align:center;color:var(--muted);f
       <span class="ico">&#128196;</span> Paper (PDF)
     </a>
   </div>
+  
 </header>
 <main class="wrap">
   <section class="abstract">
@@ -152,12 +153,12 @@ footer{max-width:860px;margin:80px auto 0;text-align:center;color:var(--muted);f
     <div class="grid">
       <div class="gallery" data-title="Aerial Mountains">
         <div class="stack">
-          <div class="card"><video data-src="videos/airmountains__env_scenic_grand_tour_22_trajhud.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Grand Tour</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/airmountains__env_scenic_spiral_climb_20_trajhud.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Spiral Climb</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/airmountains__env_scenic_pullback_rise_18_trajhud.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Pullback & Rise</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/airmountains__env_scenic_push_sweep_15_trajhud.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Push Sweep</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/airmountains__env_scenic_s_curve_reveal_21_trajhud.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">S-Curve Reveal</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/airmountains__env_scenic_wide_orbit_16_trajhud.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Wide Orbit</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/airmountains__env_scenic_grand_tour_22_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Grand Tour</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/airmountains__env_scenic_spiral_climb_20_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Spiral Climb</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/airmountains__env_scenic_pullback_rise_18_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Pullback & Rise</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/airmountains__env_scenic_push_sweep_15_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Push Sweep</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/airmountains__env_scenic_s_curve_reveal_21_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">S-Curve Reveal</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/airmountains__env_scenic_wide_orbit_16_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Wide Orbit</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
         </div>
         <div class="deckbar">
           <button class="nav prev" aria-label="previous">&#8249;</button>
@@ -168,12 +169,12 @@ footer{max-width:860px;margin:80px auto 0;text-align:center;color:var(--muted);f
       </div>
       <div class="gallery" data-title="Misty Valley">
         <div class="stack">
-          <div class="card"><video data-src="videos/valley__env_scenic_crane_arc_17_trajhud.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Crane Arc</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/valley__env_scenic_wide_orbit_16_trajhud.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Wide Orbit</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/c69bf557af05_split1_000041__greek_spiral_rise_13_trajhud.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Spiral Rise</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/valley__env_scenic_s_curve_reveal_21_trajhud.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">S-Curve Reveal</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/valley__env_scenic_pullback_rise_18_trajhud.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Pullback & Rise</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/valley__env_scenic_flyover_left_19_trajhud.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Flyover Left</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/valley__env_scenic_crane_arc_17_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Crane Arc</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/valley__env_scenic_wide_orbit_16_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Wide Orbit</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/c69bf557af05_split1_000041__greek_spiral_rise_13_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Spiral Rise</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/valley__env_scenic_s_curve_reveal_21_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">S-Curve Reveal</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/valley__env_scenic_pullback_rise_18_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Pullback & Rise</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/valley__env_scenic_flyover_left_19_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Flyover Left</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
         </div>
         <div class="deckbar">
           <button class="nav prev" aria-label="previous">&#8249;</button>
@@ -184,12 +185,12 @@ footer{max-width:860px;margin:80px auto 0;text-align:center;color:var(--muted);f
       </div>
       <div class="gallery" data-title="Medieval Town">
         <div class="stack">
-          <div class="card"><video data-src="videos/middleages__env_scenic_grand_tour_22_trajhud.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Grand Tour</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/middleages__env_scenic_push_sweep_15_trajhud.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Push Sweep</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/middleages__env_scenic_pullback_rise_18_trajhud.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Pullback & Rise</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/middleages__env_scenic_crane_arc_17_trajhud.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Crane Arc</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/c69bf557af05_split1_000041__greek_rise_small_09_trajhud.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Rise Small</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/middleages__greek_spiral_rise_13_trajhud.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Spiral Rise</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/middleages__env_scenic_grand_tour_22_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Grand Tour</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/middleages__env_scenic_push_sweep_15_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Push Sweep</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/middleages__env_scenic_pullback_rise_18_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Pullback & Rise</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/middleages__env_scenic_crane_arc_17_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Crane Arc</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/c69bf557af05_split1_000041__greek_rise_small_09_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Rise Small</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/middleages__greek_spiral_rise_13_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Spiral Rise</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
         </div>
         <div class="deckbar">
           <button class="nav prev" aria-label="previous">&#8249;</button>
@@ -204,8 +205,8 @@ footer{max-width:860px;margin:80px auto 0;text-align:center;color:var(--muted);f
           <div class="card"><video data-src="videos/c69bf557af05_split1_000041__real_split7_001343_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Real Trajectory</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/c69bf557af05_split1_000041__real_split11_000846_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Real Trajectory</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/c69bf557af05_split1_000041__truck_right_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Truck Right</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/c69bf557af05_split1_000041__greek_pullback_rise_10_trajhud.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Pullback & Rise</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/c69bf557af05_split1_000041__greek_push_large_08_trajhud.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Push In</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/c69bf557af05_split1_000041__greek_pullback_rise_10_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Pullback & Rise</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/c69bf557af05_split1_000041__greek_push_large_08_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Push In</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
         </div>
         <div class="deckbar">
           <button class="nav prev" aria-label="previous">&#8249;</button>
@@ -257,12 +258,12 @@ footer{max-width:860px;margin:80px auto 0;text-align:center;color:var(--muted);f
     <div class="grid">
       <div class="gallery" data-title="Game World">
         <div class="stack">
-          <div class="card"><video data-src="videos/135f09dd0200_split0_000001__car_forward_small_08_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Ease Forward</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/135f09dd0200_split0_000001__car_gentle_right_02_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Gentle Right</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/135f09dd0200_split0_000001__car_reverse_back_07_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Reverse</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/135f09dd0200_split0_000001__car_s_curve_city_05_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">City S-Curve</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/135f09dd0200_split0_000001__car_forward_right_curve_04_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Right Curve</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/135f09dd0200_split0_000001__car_slow_push_lane_change_06_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Lane Change</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/135f09dd0200_split0_000001__car_forward_small_08_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Ease Forward</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/135f09dd0200_split0_000001__car_gentle_right_02_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Gentle Right</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/135f09dd0200_split0_000001__car_reverse_back_07_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Reverse</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/135f09dd0200_split0_000001__car_s_curve_city_05_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">City S-Curve</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/135f09dd0200_split0_000001__car_forward_right_curve_04_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Right Curve</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/135f09dd0200_split0_000001__car_slow_push_lane_change_06_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Lane Change</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
         </div>
         <div class="deckbar">
           <button class="nav prev" aria-label="previous">&#8249;</button>
@@ -273,12 +274,12 @@ footer{max-width:860px;margin:80px auto 0;text-align:center;color:var(--muted);f
       </div>
       <div class="gallery" data-title="City Airspace">
         <div class="stack">
-          <div class="card"><video data-src="videos/0b3caf48b79d_split3_000414__airspace_big_s_curve_13_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Big S-Curve</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/airspace__airspace_wasd_long_forward_18_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Hold Forward</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/airspace__airspace_wasd_forward_sweep_15_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Forward Sweep</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/airspace__airspace_wasd_left_sweep_16_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Left Sweep</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/0b3caf48b79d_split3_000414__airspace_strafe_left_09_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Strafe Left</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/airspace__airspace_wasd_wide_s_curve_22_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Wide S-Curve</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/0b3caf48b79d_split3_000414__airspace_big_s_curve_13_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Big S-Curve</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/airspace__airspace_wasd_long_forward_18_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Hold Forward</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/airspace__airspace_wasd_forward_sweep_15_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Forward Sweep</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/airspace__airspace_wasd_left_sweep_16_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Left Sweep</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/0b3caf48b79d_split3_000414__airspace_strafe_left_09_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Strafe Left</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/airspace__airspace_wasd_wide_s_curve_22_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Wide S-Curve</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
         </div>
         <div class="deckbar">
           <button class="nav prev" aria-label="previous">&#8249;</button>
@@ -289,12 +290,12 @@ footer{max-width:860px;margin:80px auto 0;text-align:center;color:var(--muted);f
       </div>
       <div class="gallery" data-title="Game World">
         <div class="stack">
-          <div class="card"><video data-src="videos/d55850928ed4_split0_000001__wasd_combo_route_01_wasd_hud.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">WASD Combo</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/d55850928ed4_split0_000001__wasd_simple_right_09_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Strafe Right</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/d55850928ed4_split0_000001__wasd_simple_left_08_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Strafe Left</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/d55850928ed4_split0_000001__wasd_patrol_backtrack_04_wasd_hud.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Patrol & Back</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/d55850928ed4_split0_000001__wasd_evade_recover_05_wasd_hud.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Evade & Recover</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/d55850928ed4_split0_000001__wasd_step_search_06_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Step Search</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/d55850928ed4_split0_000001__wasd_combo_route_01_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">WASD Combo</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/d55850928ed4_split0_000001__wasd_simple_right_09_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Strafe Right</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/d55850928ed4_split0_000001__wasd_simple_left_08_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Strafe Left</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/d55850928ed4_split0_000001__wasd_patrol_backtrack_04_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Patrol & Back</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/d55850928ed4_split0_000001__wasd_evade_recover_05_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Evade & Recover</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/d55850928ed4_split0_000001__wasd_step_search_06_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Step Search</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
         </div>
         <div class="deckbar">
           <button class="nav prev" aria-label="previous">&#8249;</button>
@@ -305,11 +306,11 @@ footer{max-width:860px;margin:80px auto 0;text-align:center;color:var(--muted);f
       </div>
       <div class="gallery" data-title="Game World">
         <div class="stack">
-          <div class="card"><video data-src="videos/0b3caf48b79d_split3_000414__wasd_evade_recover_05_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Evade & Recover</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/0b3caf48b79d_split3_000414__wasd_evade_recover_05_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Evade & Recover</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/0b3caf48b79d_split3_000414__dolly_in_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Dolly In</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/0b3caf48b79d_split3_000414__wasd_patrol_backtrack_04_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Patrol & Back</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/0b3caf48b79d_split3_000414__wasd_step_search_06_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Step Search</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/0b3caf48b79d_split3_000414__wasd_combo_route_01_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">WASD Combo</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/0b3caf48b79d_split3_000414__wasd_patrol_backtrack_04_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Patrol & Back</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/0b3caf48b79d_split3_000414__wasd_step_search_06_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Step Search</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/0b3caf48b79d_split3_000414__wasd_combo_route_01_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">WASD Combo</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/0b3caf48b79d_split3_000414__truck_right_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Truck Right</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
         </div>
         <div class="deckbar">
@@ -321,10 +322,10 @@ footer{max-width:860px;margin:80px auto 0;text-align:center;color:var(--muted);f
       </div>
       <div class="gallery" data-title="Game World">
         <div class="stack">
-          <div class="card"><video data-src="videos/135f09dd0200_split0_000001__wasd_random_walk_02_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Free Walk</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/135f09dd0200_split0_000001__wasd_step_search_06_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Step Search</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/135f09dd0200_split0_000001__wasd_corner_cut_03_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Corner Cut</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/135f09dd0200_split0_000001__wasd_combo_route_01_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">WASD Combo</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/135f09dd0200_split0_000001__wasd_random_walk_02_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Free Walk</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/135f09dd0200_split0_000001__wasd_step_search_06_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Step Search</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/135f09dd0200_split0_000001__wasd_corner_cut_03_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Corner Cut</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/135f09dd0200_split0_000001__wasd_combo_route_01_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">WASD Combo</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/135f09dd0200_split0_000001__snake_fwd_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Snake Forward</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/135f09dd0200_split0_000001__truck_right_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Truck Right</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
         </div>
@@ -337,11 +338,11 @@ footer{max-width:860px;margin:80px auto 0;text-align:center;color:var(--muted);f
       </div>
       <div class="gallery" data-title="Game World">
         <div class="stack">
-          <div class="card"><video data-src="videos/135f09dd0200_split3_000594__wasd_combo_route_01_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">WASD Combo</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/135f09dd0200_split3_000594__wasd_simple_back_10_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Move Back</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/135f09dd0200_split3_000594__wasd_simple_right_09_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Strafe Right</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/135f09dd0200_split3_000594__wasd_patrol_backtrack_04_wasd.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Patrol & Back</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/135f09dd0200_split3_000594__wasd_combo_route_01_wasd_v2.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">WASD Combo</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/135f09dd0200_split3_000594__wasd_combo_route_01_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">WASD Combo</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/135f09dd0200_split3_000594__wasd_simple_back_10_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Move Back</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/135f09dd0200_split3_000594__wasd_simple_right_09_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Strafe Right</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/135f09dd0200_split3_000594__wasd_patrol_backtrack_04_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Patrol & Back</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/135f09dd0200_split3_000594__wasd_combo_route_01_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">WASD Combo</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/135f09dd0200_split3_000594__snake_fwd_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Snake Forward</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
         </div>
         <div class="deckbar">
@@ -483,10 +484,10 @@ footer{max-width:860px;margin:80px auto 0;text-align:center;color:var(--muted);f
     <div class="grid">
       <div class="gallery" data-title="A-Man-And-A-Woman-Ride-Sports-Bikes-On-The-Highway-At-Sunset-In-Gear-And-Protective-Gm1170782210-324106554">
         <div class="stack">
+          <div class="card"><video data-src="videos/a-man-and-a-woman-ride-sports-bikes-on-the-highway-at-sunset-in-gear-and-protective-gm1170782210-324106554_part1_e2868b4ede_0-481__orbit_left_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Orbit Left</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/a-man-and-a-woman-ride-sports-bikes-on-the-highway-at-sunset-in-gear-and-protective-gm1170782210-324106554_part1_e2868b4ede_0-481__crane_up_fwd_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Crane Up</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/a-man-and-a-woman-ride-sports-bikes-on-the-highway-at-sunset-in-gear-and-protective-gm1170782210-324106554_part1_e2868b4ede_0-481__dolly_in_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Dolly In</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/a-man-and-a-woman-ride-sports-bikes-on-the-highway-at-sunset-in-gear-and-protective-gm1170782210-324106554_part1_e2868b4ede_0-481__dolly_out_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Dolly Out</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/a-man-and-a-woman-ride-sports-bikes-on-the-highway-at-sunset-in-gear-and-protective-gm1170782210-324106554_part1_e2868b4ede_0-481__orbit_left_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Orbit Left</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
         </div>
         <div class="deckbar">
           <button class="nav prev" aria-label="previous">&#8249;</button>
@@ -497,8 +498,8 @@ footer{max-width:860px;margin:80px auto 0;text-align:center;color:var(--muted);f
       </div>
       <div class="gallery" data-title="Animal-Wildlife-Deer-Run-Park-Field-Flock-Summer-Reserve-Fauna-Gm1336653954-417840028">
         <div class="stack">
-          <div class="card"><video data-src="videos/animal-wildlife-deer-run-park-field-flock-summer-reserve-fauna-gm1336653954-417840028_part2_ffc211a8b1_0-263__crane_up_fwd_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Crane Up</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/animal-wildlife-deer-run-park-field-flock-summer-reserve-fauna-gm1336653954-417840028_part2_ffc211a8b1_0-263__real_part1_e5efc62c68_0-253_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Real Trajectory</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/animal-wildlife-deer-run-park-field-flock-summer-reserve-fauna-gm1336653954-417840028_part2_ffc211a8b1_0-263__crane_up_fwd_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Crane Up</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/animal-wildlife-deer-run-park-field-flock-summer-reserve-fauna-gm1336653954-417840028_part2_ffc211a8b1_0-263__dolly_in_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Dolly In</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/animal-wildlife-deer-run-park-field-flock-summer-reserve-fauna-gm1336653954-417840028_part2_ffc211a8b1_0-263__dolly_in_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Dolly In</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
         </div>
@@ -511,8 +512,8 @@ footer{max-width:860px;margin:80px auto 0;text-align:center;color:var(--muted);f
       </div>
       <div class="gallery" data-title="A-Wide-Angle-Male-Skier-Aged-In-Black-Equipment-And-White-Helmet-With-Ski-Poles-Gm1205256266-347124942">
         <div class="stack">
-          <div class="card"><video data-src="videos/a-wide-angle-male-skier-aged-in-black-equipment-and-white-helmet-with-ski-poles-gm1205256266-347124942_part1_914d782784_0-335__crane_up_fwd_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Crane Up</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/a-wide-angle-male-skier-aged-in-black-equipment-and-white-helmet-with-ski-poles-gm1205256266-347124942_part1_914d782784_0-335__real_part1_4b3e9a9b48_0-185_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Real Trajectory</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/a-wide-angle-male-skier-aged-in-black-equipment-and-white-helmet-with-ski-poles-gm1205256266-347124942_part1_914d782784_0-335__crane_up_fwd_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Crane Up</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/a-wide-angle-male-skier-aged-in-black-equipment-and-white-helmet-with-ski-poles-gm1205256266-347124942_part1_914d782784_0-335__real_part1_d0eed6b5fe_0-241_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Real Trajectory</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/a-wide-angle-male-skier-aged-in-black-equipment-and-white-helmet-with-ski-poles-gm1205256266-347124942_part1_914d782784_0-335__snake_fwd_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Snake Forward</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
         </div>
@@ -525,9 +526,9 @@ footer{max-width:860px;margin:80px auto 0;text-align:center;color:var(--muted);f
       </div>
       <div class="gallery" data-title="Blue-Spotted-Stingray-In-Red-Sea-Close-Up-Gm1212442965-351951197">
         <div class="stack">
+          <div class="card"><video data-src="videos/blue-spotted-stingray-in-red-sea-close-up-gm1212442965-351951197_part2_0279a949d5_0-327__truck_left_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Truck Left</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/blue-spotted-stingray-in-red-sea-close-up-gm1212442965-351951197_part2_0279a949d5_0-327__dolly_in_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Dolly In</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/blue-spotted-stingray-in-red-sea-close-up-gm1212442965-351951197_part2_0279a949d5_0-327__real_gt_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Real Trajectory</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/blue-spotted-stingray-in-red-sea-close-up-gm1212442965-351951197_part2_0279a949d5_0-327__truck_left_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Truck Left</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/blue-spotted-stingray-in-red-sea-close-up-gm1212442965-351951197_part2_0279a949d5_0-327__snake_fwd_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Snake Forward</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
         </div>
         <div class="deckbar">
@@ -539,8 +540,8 @@ footer{max-width:860px;margin:80px auto 0;text-align:center;color:var(--muted);f
       </div>
       <div class="gallery" data-title="A-Wide-Angle-Male-Skier-Aged-In-Black-Equipment-And-White-Helmet-With-Ski-Poles-Gm1205271596-347131744">
         <div class="stack">
-          <div class="card"><video data-src="videos/a-wide-angle-male-skier-aged-in-black-equipment-and-white-helmet-with-ski-poles-gm1205271596-347131744_part1_b47c7d10bf_0-481__crane_up_fwd_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Crane Up</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/a-wide-angle-male-skier-aged-in-black-equipment-and-white-helmet-with-ski-poles-gm1205271596-347131744_part1_b47c7d10bf_0-481__orbit_left_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Orbit Left</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/a-wide-angle-male-skier-aged-in-black-equipment-and-white-helmet-with-ski-poles-gm1205271596-347131744_part1_b47c7d10bf_0-481__crane_up_fwd_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Crane Up</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/a-wide-angle-male-skier-aged-in-black-equipment-and-white-helmet-with-ski-poles-gm1205271596-347131744_part1_b47c7d10bf_0-481__real_part3_7508dca911_0-259_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Real Trajectory</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/a-wide-angle-male-skier-aged-in-black-equipment-and-white-helmet-with-ski-poles-gm1205271596-347131744_part1_b47c7d10bf_0-481__snake_fwd_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Snake Forward</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
         </div>
@@ -553,10 +554,10 @@ footer{max-width:860px;margin:80px auto 0;text-align:center;color:var(--muted);f
       </div>
       <div class="gallery" data-title="A-Woman-Walks-Along-The-Bank-Of-The-City-Pond-Walks-Along-The-Road-Behind-The-Fence-Gm1345705027-423695997">
         <div class="stack">
+          <div class="card"><video data-src="videos/a-woman-walks-along-the-bank-of-the-city-pond-walks-along-the-road-behind-the-fence-gm1345705027-423695997_part1_6b0c7b59e0_0-481__orbit_left_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Orbit Left</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/a-woman-walks-along-the-bank-of-the-city-pond-walks-along-the-road-behind-the-fence-gm1345705027-423695997_part1_6b0c7b59e0_0-481__crane_up_fwd_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Crane Up</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/a-woman-walks-along-the-bank-of-the-city-pond-walks-along-the-road-behind-the-fence-gm1345705027-423695997_part1_6b0c7b59e0_0-481__dolly_out_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Dolly Out</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/a-woman-walks-along-the-bank-of-the-city-pond-walks-along-the-road-behind-the-fence-gm1345705027-423695997_part1_6b0c7b59e0_0-481__truck_right_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Truck Right</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/a-woman-walks-along-the-bank-of-the-city-pond-walks-along-the-road-behind-the-fence-gm1345705027-423695997_part1_6b0c7b59e0_0-481__orbit_left_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Orbit Left</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
         </div>
         <div class="deckbar">
           <button class="nav prev" aria-label="previous">&#8249;</button>
@@ -567,8 +568,8 @@ footer{max-width:860px;margin:80px auto 0;text-align:center;color:var(--muted);f
       </div>
       <div class="gallery" data-title="Aerial-Of-Couple-Ride-On-Motorbike-On-Road-Along-Rice-Field-Plantation-Drone-Shot-Of-Gm1677960105-536424086">
         <div class="stack">
-          <div class="card"><video data-src="videos/aerial-of-couple-ride-on-motorbike-on-road-along-rice-field-plantation-drone-shot-of-gm1677960105-536424086_part1_5a7620d5b5_0-299__dolly_in_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Dolly In</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/aerial-of-couple-ride-on-motorbike-on-road-along-rice-field-plantation-drone-shot-of-gm1677960105-536424086_part1_5a7620d5b5_0-299__real_part2_0279a949d5_0-327_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Real Trajectory</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
+          <div class="card"><video data-src="videos/aerial-of-couple-ride-on-motorbike-on-road-along-rice-field-plantation-drone-shot-of-gm1677960105-536424086_part1_5a7620d5b5_0-299__dolly_in_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Dolly In</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/aerial-of-couple-ride-on-motorbike-on-road-along-rice-field-plantation-drone-shot-of-gm1677960105-536424086_part1_5a7620d5b5_0-299__dolly_out_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Dolly Out</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/aerial-of-couple-ride-on-motorbike-on-road-along-rice-field-plantation-drone-shot-of-gm1677960105-536424086_part1_5a7620d5b5_0-299__real_gt_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Real Trajectory</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
         </div>
@@ -581,10 +582,10 @@ footer{max-width:860px;margin:80px auto 0;text-align:center;color:var(--muted);f
       </div>
       <div class="gallery" data-title="Aerial-View-Electric-Car-Driving-On-Country-Road-Gm541931272-98295151">
         <div class="stack">
+          <div class="card"><video data-src="videos/aerial-view-electric-car-driving-on-country-road-gm541931272-98295151_part1_d2ab3cab2d_0-289__truck_left_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Truck Left</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/aerial-view-electric-car-driving-on-country-road-gm541931272-98295151_part1_d2ab3cab2d_0-289__crane_up_fwd_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Crane Up</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/aerial-view-electric-car-driving-on-country-road-gm541931272-98295151_part1_d2ab3cab2d_0-289__dolly_in_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Dolly In</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/aerial-view-electric-car-driving-on-country-road-gm541931272-98295151_part1_d2ab3cab2d_0-289__orbit_left_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Orbit Left</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/aerial-view-electric-car-driving-on-country-road-gm541931272-98295151_part1_d2ab3cab2d_0-289__truck_left_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Truck Left</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
         </div>
         <div class="deckbar">
           <button class="nav prev" aria-label="previous">&#8249;</button>
@@ -595,10 +596,10 @@ footer{max-width:860px;margin:80px auto 0;text-align:center;color:var(--muted);f
       </div>
       <div class="gallery" data-title="Aerial-View-Of-A-Backcountry-Skier-Rides-Freeride-On-A-Steep-Slope-Professional-Ski-Gm1358558239-432140282">
         <div class="stack">
+          <div class="card"><video data-src="videos/aerial-view-of-a-backcountry-skier-rides-freeride-on-a-steep-slope-professional-ski-gm1358558239-432140282_part1_7d63e84876_0-455__orbit_left_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Orbit Left</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/aerial-view-of-a-backcountry-skier-rides-freeride-on-a-steep-slope-professional-ski-gm1358558239-432140282_part1_7d63e84876_0-455__crane_up_fwd_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Crane Up</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/aerial-view-of-a-backcountry-skier-rides-freeride-on-a-steep-slope-professional-ski-gm1358558239-432140282_part1_7d63e84876_0-455__dolly_in_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Dolly In</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/aerial-view-of-a-backcountry-skier-rides-freeride-on-a-steep-slope-professional-ski-gm1358558239-432140282_part1_7d63e84876_0-455__dolly_out_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Dolly Out</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/aerial-view-of-a-backcountry-skier-rides-freeride-on-a-steep-slope-professional-ski-gm1358558239-432140282_part1_7d63e84876_0-455__orbit_left_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Orbit Left</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
         </div>
         <div class="deckbar">
           <button class="nav prev" aria-label="previous">&#8249;</button>
@@ -609,10 +610,10 @@ footer{max-width:860px;margin:80px auto 0;text-align:center;color:var(--muted);f
       </div>
       <div class="gallery" data-title="Aerial-View-Of-A-Car-Driving-In-The-Snowy-Forest-In-Lapland-Gm1481854142-509019427">
         <div class="stack">
+          <div class="card"><video data-src="videos/aerial-view-of-a-car-driving-in-the-snowy-forest-in-lapland-gm1481854142-509019427_part1_2184a0f227_0-377__orbit_left_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Orbit Left</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/aerial-view-of-a-car-driving-in-the-snowy-forest-in-lapland-gm1481854142-509019427_part1_2184a0f227_0-377__crane_up_fwd_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Crane Up</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/aerial-view-of-a-car-driving-in-the-snowy-forest-in-lapland-gm1481854142-509019427_part1_2184a0f227_0-377__snake_fwd_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Snake Forward</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
           <div class="card"><video data-src="videos/aerial-view-of-a-car-driving-in-the-snowy-forest-in-lapland-gm1481854142-509019427_part1_2184a0f227_0-377__truck_left_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Truck Left</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
-          <div class="card"><video data-src="videos/aerial-view-of-a-car-driving-in-the-snowy-forest-in-lapland-gm1481854142-509019427_part1_2184a0f227_0-377__orbit_left_page_pip.mp4" loop muted playsinline preload="none"></video><div class="cinfo"><span class="ctag">Orbit Left</span></div><button class="expand" aria-label="enlarge">&#9974;</button><div class="cveil"></div></div>
         </div>
         <div class="deckbar">
           <button class="nav prev" aria-label="previous">&#8249;</button>
